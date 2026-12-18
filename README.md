@@ -20,12 +20,11 @@ the TMDB REST API that the user can use to get movie data from TMDB.
 
 	program: MLME. Movies Library Metadata Explorer using Django.
     name as a package: movies_lib_explorer 
-	version: 0.2.1
+	version: 0.2.2
 	author: Joan A. Pinol
 	author_nickname: japinol
 	author_gitHub: japinol7
-	author_twitter: @japinol
-	Python requires: 3.14 or greater.
+	Python requires: 3.15 or greater.
 
 
 ## Screenshots
